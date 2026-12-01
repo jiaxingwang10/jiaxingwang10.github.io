@@ -5,6 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper “FlowTrain: Flow-Based Decoupled Training for Industrial-Grade
-Vision-Language Models” and "MixEmb: Importance-Aware Quantization and Caching Co-Design for Industrial Decentral-
-ized Embedding Training" are accepted by EMNLP 2026 Industrial Track.
+Our papers ["FlowTrain: Flow-Based Decoupled Training for Industrial-Grade Vision-Language Models"](https://aclanthology.org/2026.emnlp-industry.101/) and ["MixEmb: Importance-Aware Quantization and Caching Co-Design for Industrial Decentralized Embedding Training"](https://aclanthology.org/2026.emnlp-industry.48/) are accepted by EMNLP 2026 Industry Track.
