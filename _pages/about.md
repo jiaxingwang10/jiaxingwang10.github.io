@@ -112,13 +112,15 @@ latest_posts:
     <h1>Jiaxing Wang <span class="profile-name-zh">(王家兴)</span></h1>
     <p style="font-size: 1.2rem; margin-bottom: 5px;">Researcher, JD.com</p>
     <p style="font-size: 1.1rem; margin-bottom: 5px; color: var(--global-text-color-light);">Beijing, China</p>
-    <p style="font-size: 1.1rem; margin-bottom: 15px;"><strong>Email:</strong> wjiaxing94 [at] gmail.com</p>
+    <p style="font-size: 1.1rem; margin-bottom: 5px;"><strong>Email:</strong> wjiaxing94 [at] gmail.com</p>
+    <p style="font-size: 1.1rem; margin-bottom: 15px;"><strong>Xiaohongshu (小红书):</strong> 2032196089</p>
 
     <div class="social" style="font-size: 2rem; margin-top: 15px;">
       <div class="contact-icons">
         <a href="https://scholar.google.com/citations?user=EHGfstcAAAAJ&hl=en" title="Google Scholar" target="_blank"><i class="ai ai-google-scholar"></i></a>
         <a href="https://github.com/jiaxingwang10" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
         <a href="https://www.linkedin.com/in/jiaxing-wang-bb289b3a5/" title="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://x.com/JiaxingWang1" title="X (@JiaxingWang1)" aria-label="X (@JiaxingWang1)" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
       </div>
     </div>
   </div>
